@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SimpleFlow</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ستون چپ -->
+  <div class="left"></div>
+
+  <!-- ستون راست -->
+  <div class="right">
+
+    <!-- هدر -->
+    <div class="header">
+      <div class="logo-dot"></div>
+      <div class="logo-text">SimpleFlow</div>
+    </div>
+
+    <!-- فرم -->
+    <form>
+
+      <!-- تب‌ها -->
+      <div class="tabs">
+        <button type="button" class="active">Sign Up</button>
+        <button type="button">Sign In</button>
+      </div>
+
+      <!-- Username -->
+      <label>Username</label>
+      <input type="text" placeholder="Pick A Username">
+      <p class="error-text">Username must be between 3 and 15 characters</p>
+
+      <!-- Full Name -->
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter Your Name">
+
+      <!-- Email -->
+      <label>Email</label>
+      <input type="email" placeholder="Enter Your Email Address">
+
+      <!-- Password -->
+      <div class="password-row">
+       <label>Password</label>
+      <span class="forgot">Forgot Password?</span>
+      </div>
+
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter Password"
+      />
+    
+
+      <!-- Rules -->
+      <ul class="rules">
+       <li id="r-strength">Password Strength: Weak</li>
+       <li id="r-name">Cannot contain your name or email address</li>
+       <li id="r-length">At least 8 characters</li>
+       <li id="r-number">Contains a number or symbol</li>
+      </ul>
+      
+
+      <!-- Submit -->
+      <button class="submit">Create Account</button>
+
+      <!-- Terms -->
+      <p class="terms">
+        By signing up to create an account I accept Company's
+        <b>Terms of use</b> & <b>Privacy Policy</b>
+      </p>
+
+    </form>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

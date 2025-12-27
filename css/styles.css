@@ -1,0 +1,241 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
+/* کارت اصلی */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
+/* کارت اصلی */
+.container {
+  width: 1000px;
+  height: 650px;
+  margin: 40px auto;
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  gap:70px;
+}
+
+/* ستون چپ (عکس فیگما) */
+.left {
+  width: 50%;
+  background: url("../assets/left-bg.png") no-repeat center;
+  background-size: cover;
+  border-radius:20px;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
+
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
+/* کارت اصلی */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
+/* کارت اصلی */
+.container {
+  width: 1000px;
+  height: 650px;
+  margin: 40px auto;
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  gap:70px;
+}
+
+/* ستون چپ (عکس فیگما) */
+.left {
+  width: 50%;
+  background: url("../assets/left-bg.png") no-repeat center;
+  background-size: cover;
+  border-radius:20px;
+}
+
+/* ستون راست */
+.right {
+  width: 50%;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top:20px ;
+  padding-bottom:20px;
+
+  
+
+}
+
+/* هدر */
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo-dot {
+  width: 10px;
+  height: 10px;
+  background: #5b6cff;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-weight: bold;
+}
+
+/* تب‌ها */
+.tabs {
+  display: flex;
+  background: #eef0ff;
+  border-radius: 10px;
+  padding: 4px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  margin: 0 15px 25px 15px;
+   width: 100%;
+   border: 1px solid #ccc;
+   transform: translateX(-14px);
+}
+
+.tabs button {
+  width: 100%;
+  flex: 1;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 8px;
+   box-sizing: border-box;
+   margin: 0;
+   color: #8b8fae;
+  color: #8b8fae;
+
+}
+
+.tabs .active {
+  background: #5b6cff;
+  color: #fff;
+}
+
+/* فرم */
+form label {
+  display: block;
+  margin-top: 14px;
+  font-size: 13px;
+  padding: 0 12px;
+
+
+}
+
+form input {
+  width: 100%;
+  padding:12px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* خطا */
+.error-text {
+  color: #c0392b;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+/* پسورد */
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot {
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+}
+
+/* قوانین پسورد */
+.rules {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 20px;
+  font-size: 13px;
+}
+
+.rules li {
+  margin-bottom: 6px;
+  color: #c0392b;
+  position: relative;
+  padding-left: 20px;
+}
+
+.rules li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #c0392b;
+}
+
+.rules li.valid {
+  color: #2ecc71;
+}
+
+.rules li.valid::before {
+  content: "✔";
+  color: #2ecc71;
+}
+
+/* دکمه */
+.submit {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #5b6cff, #7c88ff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* متن قوانین */
+.terms {
+  margin-top: 50px;
+  font-size: 9px;
+  color: #999;
+  text-align: center;
+  
+}
+
